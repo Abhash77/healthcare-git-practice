@@ -1,1 +1,3 @@
 # Healthcare Git Practice
+# This is my first git practice project.
+I am learning Git and GitHub for AI Engineering.
